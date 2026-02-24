@@ -1,0 +1,12 @@
+# deny-by-default .gitignore
+*
+
+# blanket allows
+!.gitignore
+!README.md
+!LICENSE
+
+# homebrew formulas
+!/Formula
+!/Formula/youplot_rs.rb
+!/Formula/nvd.rb
