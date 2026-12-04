@@ -8,5 +8,4 @@
 
 # homebrew formulas
 !/Formula
-!/Formula/youplot_rs.rb
-!/Formula/nvd.rb
+!/Formula/*.rb
